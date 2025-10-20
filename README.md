@@ -14,7 +14,7 @@ The Transformer is a deep learning architecture that relies entirely on attentio
 .
 ├── Self_attention_mechanism.ipynb    # Self-attention from scratch
 ├── Multi_Head_Attention.ipynb        # Multi-head attention mechanism
-├── Transformer.ipynb                 # Complete Transformer in PyTorch
+├── Transformer.ipynb                 # Complete Transformer using numpy
 ├── Transformers_notes.pdf            # Detailed notes and theory
 ├── LICENSE                           # MIT License
 └── README.md                         # This file
